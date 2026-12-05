@@ -1,0 +1,196 @@
+{
+  "ThemeId": "ebdcd554-a3ef-42a7-9892-0bd1c396d212",
+  "ThemeName": "i18n:theme_name",
+  "Description": "i18n:theme_description",
+  "ThemeAuthor": "dragonish",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.4.5",
+  "SchemaVersion": 2,
+  "BaseBackgroundColor": "#150A26",
+  "BaseTextColor": "#F2EAFB",
+  "BaseAccentColor": "#C77DFF",
+  "AppBackgroundColor": "transparent",
+  "AppBorderWidth": 0,
+  "AppBorderRadius": 0,
+  "AppPaddingTop": 0,
+  "AppPaddingRight": 0,
+  "AppPaddingBottom": 0,
+  "AppPaddingLeft": 0,
+  "QueryBoxBackgroundColor": "#150A26",
+  "QueryBoxFontColor": "#F2EAFB",
+  "QueryBoxCursorColor": "#C77DFF",
+  "QueryBoxBorderRadius": 8,
+  "QueryBoxTextSelectionBackgroundColor": "#C77DFF",
+  "QueryBoxTextSelectionColor": "#1A0B2E",
+  "ResultItemTitleColor": "#F2EAFB",
+  "ResultItemSubTitleColor": "#B9A8D6",
+  "ResultItemTailTextColor": "#C77DFF",
+  "ResultItemBorderRadius": 8,
+  "ResultItemPaddingLeft": 13,
+  "ResultItemPaddingRight": 12,
+  "ResultItemHoverBackgroundColor": "#241543",
+  "ResultItemActiveBackgroundColor": "transparent",
+  "ResultItemActiveTitleColor": "#1A0B2E",
+  "ResultItemActiveSubTitleColor": "#3A1A5E",
+  "ResultItemActiveTailTextColor": "#1A0B2E",
+  "ResultItemActiveIndicatorColor": "#C77DFF",
+  "ResultItemActiveIndicatorWidth": 4,
+  "ResultItemActiveIndicatorBorderRadius": 2,
+  "ResultItemActiveIndicatorInsetLeft": 4,
+  "ResultItemActiveIndicatorInsetTop": 5,
+  "ResultItemActiveIndicatorInsetBottom": 5,
+  "ResultContainerPaddingTop": 8,
+  "ResultContainerPaddingBottom": 8,
+  "ToolbarBackgroundColor": "#150A26",
+  "ToolbarBorderColor": "#4A2A6E",
+  "ToolbarFontColor": "#F2EAFB",
+  "ToolbarPrimaryFontColor": "#F2EAFB",
+  "ToolbarHotkeyBackgroundColor": "#150A26",
+  "ToolbarHotkeyBorderColor": "#4A2A6E",
+  "ToolbarHotkeyFontColor": "#C77DFF",
+  "ToolbarPrimaryHotkeyBackgroundColor": "#C77DFF",
+  "ToolbarPrimaryHotkeyBorderColor": "#C77DFF",
+  "ToolbarPrimaryHotkeyFontColor": "#1A0B2E",
+  "PreviewBackgroundColor": "#150A26",
+  "PreviewBorderColor": "#4A2A6E",
+  "PreviewBorderRadius": 8,
+  "PreviewSplitLineColor": "#4A2A6E",
+  "PreviewPropertyTitleColor": "#C77DFF",
+  "PreviewTagBackgroundColor": "#C77DFF",
+  "PreviewTagBorderColor": "#C77DFF",
+  "PreviewTagBorderRadius": 4,
+  "PreviewTagFontColor": "#1A0B2E",
+  "ActionContainerBackgroundColor": "transparent",
+  "ActionContainerBorderWidth": 0,
+  "ActionContainerBorderRadius": 8,
+  "ActionContainerDividerColor": "#4A2A6E",
+  "ActionContainerHeaderFontColor": "#C77DFF",
+  "ActionContainerPaddingRight": 24,
+  "ActionContainerPaddingBottom": 8,
+  "ActionContainerPaddingLeft": 24,
+  "ActionQueryBoxBackgroundColor": "#150A26",
+  "ActionQueryBoxBorderRadius": 8,
+  "ActionItemFontColor": "#F2EAFB",
+  "ActionItemBorderRadius": 8,
+  "ActionItemHotkeyBackgroundColor": "#150A26",
+  "ActionItemHotkeyBorderColor": "#4A2A6E",
+  "ActionItemHotkeyFontColor": "#C77DFF",
+  "ActionItemActiveBackgroundColor": "#C77DFF",
+  "ActionItemActiveFontColor": "#1A0B2E",
+  "ActionItemActiveHotkeyBackgroundColor": "#1A0B2E",
+  "ActionItemActiveHotkeyBorderColor": "#C77DFF",
+  "ActionItemActiveHotkeyFontColor": "#C77DFF",
+  "RefinementButtonBackgroundColor": "#150A26",
+  "RefinementButtonBorderColor": "#4A2A6E",
+  "RefinementButtonFontColor": "#F2EAFB",
+  "RefinementButtonIconColor": "#C77DFF",
+  "RefinementButtonHoverBackgroundColor": "#241543",
+  "RefinementButtonActiveBackgroundColor": "#C77DFF",
+  "RefinementButtonActiveBorderColor": "#C77DFF",
+  "RefinementButtonActiveFontColor": "#1A0B2E",
+  "RefinementButtonActiveIconColor": "#1A0B2E",
+  "RefinementButtonActiveHoverBackgroundColor": "#E3B8FF",
+  "GlanceFontColor": "#C77DFF",
+  "GlanceIconColor": "#C77DFF",
+  "AttentionFontColor": "#FF9EBB",
+  "AttentionIconColor": "#FF9EBB",
+  "OverlayBackgroundColor": "#150A26",
+  "OverlayFontColor": "#F2EAFB",
+  "SuccessColor": "#D8B4FE",
+  "WarningColor": "#FF9EBB",
+  "WarningTextColor": "#FF9EBB",
+  "ScrollbarThumbColor": "#4A2A6E",
+  "ScrollbarThumbHoverColor": "#C77DFF",
+  "ScrollbarThumbActiveColor": "#E3B8FF",
+  "ScrollbarBorderRadius": 4,
+  "Surfaces": {
+    "App": {
+      "ContentInsets": {
+        "Top": 56,
+        "Right": 26,
+        "Bottom": 20,
+        "Left": 28
+      },
+      "Frame": {
+        "Source": "assets/launcher-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 160,
+          "Right": 160,
+          "Bottom": 160,
+          "Left": 160
+        },
+        "Insets": {
+          "Top": 56,
+          "Right": 56,
+          "Bottom": 56,
+          "Left": 56
+        }
+      }
+    },
+    "QueryBox": {
+      "Frame": {
+        "Source": "assets/query-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ResultItemActive": {
+      "Frame": {
+        "Source": "assets/selected-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ActionContainer": {
+      "Frame": {
+        "Source": "assets/action-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 80,
+          "Right": 80,
+          "Bottom": 80,
+          "Left": 80
+        },
+        "Insets": {
+          "Top": 28,
+          "Right": 28,
+          "Bottom": 28,
+          "Left": 28
+        }
+      }
+    }
+  },
+  "I18n": {
+    "en_US": {
+      "theme_name": "Alien Spaceship",
+      "theme_description": "Deep-space night in cosmic violet: a UFO hovers over the top-left corner, its glow pooled on the frame below; a little alien stands in the action menu's bottom-right corner."
+    },
+    "zh_CN": {
+      "theme_name": "外星飞船",
+      "theme_description": "深空之夜，星紫：左上角一艘飞碟悬停在窗口上方，下方框沿上落着一团光晕；操作菜单右下角站着一只小外星人。"
+    }
+  }
+}
